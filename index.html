@@ -3,55 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-    <meta name="theme-color" content="#17152a" />
+    <meta name="theme-color" content="#f6ead9" />
     <title>星雾小偶 · 露光奇遇 — 3D盲盒</title>
-    <link rel="stylesheet" crossorigin href="./assets/index-B4qBq4jT.css">
-    <style>
-      html, body { background: #17152a; }
-      #root > div { isolation: isolate; }
-      #root > div > div:first-child { filter: saturate(1.08) contrast(1.06) brightness(.98); }
-      #root > div::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: 4;
-        pointer-events: none;
-        background:
-          radial-gradient(ellipse at 50% 34%, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 42%),
-          linear-gradient(180deg, rgba(21,18,45,.18) 0%, rgba(21,18,45,0) 25%, rgba(21,18,45,0) 72%, rgba(21,18,45,.26) 100%);
-        mix-blend-mode: soft-light;
-      }
-      #root > div::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: 5;
-        pointer-events: none;
-        background:
-          radial-gradient(ellipse at center, transparent 48%, rgba(10,8,24,.34) 100%),
-          repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0px, rgba(255,255,255,.018) 1px, transparent 1px, transparent 3px);
-        opacity: .58;
-      }
-      @media (prefers-reduced-motion: reduce) {
-        #root > div::before, #root > div::after { opacity: .3; }
-      }
-    </style>
-    <script>
-      (() => {
-        const originalGetContext = HTMLCanvasElement.prototype.getContext;
-        HTMLCanvasElement.prototype.getContext = function(type, attributes) {
-          if (type === "webgl2" || type === "webgl" || type === "experimental-webgl") {
-            attributes = Object.assign({}, attributes, {
-              antialias: true,
-              alpha: true,
-              powerPreference: "high-performance"
-            });
-          }
-          return originalGetContext.call(this, type, attributes);
-        };
-      })();
-    </script>
-    <script type="module" crossorigin src="./assets/index-CtEdSoxX.js"></script>
+    <script type="module" crossorigin src="./assets/index-BKOpTzr5.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BgpdLY7B.css">
   </head>
   <body>
     <div id="root"></div>
